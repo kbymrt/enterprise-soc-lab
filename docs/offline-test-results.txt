@@ -1,0 +1,10 @@
+test_burst (test_detect.Tests.test_burst) ... ok
+test_kerberos (test_detect.Tests.test_kerberos) ... ok
+test_spread (test_detect.Tests.test_spread) ... ok
+test_sysmon (test_detect.Tests.test_sysmon) ... ok
+test_sysmon_provider (test_detect.Tests.test_sysmon_provider) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

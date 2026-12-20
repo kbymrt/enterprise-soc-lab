@@ -1,0 +1,6 @@
+# Run searches separately; map sourcetype and field names to your deployment.
+index=windows EventCode=4625 | bin _time span=5m | stats count by _time host IpAddress TargetUserName | where count>=5
+
+index=windows EventCode=4769 TicketEncryptionType=0x17 | stats count by host TargetUserName ServiceName
+
+index=windows EventCode=1 (Image="*\\whoami.exe" OR Image="*\\ipconfig.exe") | table _time host User Image CommandLine

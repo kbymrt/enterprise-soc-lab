@@ -1,0 +1,7 @@
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:00:00+00:00", "event_id": 4625}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:01:00+00:00", "event_id": 4625}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:02:00+00:00", "event_id": 4625}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:03:00+00:00", "event_id": 4625}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:04:00+00:00", "event_id": 4625}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:06:00+00:00", "event_id": 4769, "ticket_encryption": "0x17", "service": "HTTP/demo.example"}
+{"host": "DC01", "source": "192.0.2.10", "user": "demo", "time": "2026-01-01T00:07:00+00:00", "event_id": 1, "provider": "Sysmon", "image": "whoami.exe"}

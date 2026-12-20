@@ -1,0 +1,27 @@
+[
+  {
+    "rule": "repeated-logon-failure",
+    "severity": "medium",
+    "time": "2026-01-01T00:04:00+00:00",
+    "host": "DC01",
+    "user": "demo",
+    "source": "192.0.2.10",
+    "count": 5
+  },
+  {
+    "rule": "legacy-kerberos-encryption",
+    "severity": "low",
+    "time": "2026-01-01T00:06:00+00:00",
+    "host": "DC01",
+    "user": "demo",
+    "service": "HTTP/demo.example"
+  },
+  {
+    "rule": "discovery-command",
+    "severity": "informational",
+    "time": "2026-01-01T00:07:00+00:00",
+    "host": "DC01",
+    "user": "demo",
+    "image": "whoami.exe"
+  }
+]
