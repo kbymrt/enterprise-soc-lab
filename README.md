@@ -28,4 +28,4 @@ Fields: time (ISO 8601 with timezone), host, event_id; optional source, user, se
 - [Synthetic sample](samples/events.jsonl)
 
 ## Evidence and limitations
-The code and sample events are newly reconstructed, AI-assisted portfolio material, not original course submissions. Offline tests prove rule behavior only; live AD, collection and Splunk integration remain to be verified. Fixed-bin Splunk queries are illustrative rather than identical to the Python sliding-window rule. No passwords or actual user events are included.
+The code and sample events are newly reconstructed portfolio material, not original course submissions. Offline tests prove rule behavior only; live AD, collection and Splunk integration remain to be verified. Fixed-bin Splunk queries are illustrative rather than identical to the Python sliding-window rule. No passwords or actual user events are included.
